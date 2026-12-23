@@ -7,7 +7,7 @@ export default defineNuxtConfig({
         { 
           src: "https://widget-cdn.simplepractice.com/assets/integration-1.0.js",
           // src: "assets/js/simplepracticeWidget.js", type: 'module',
-          body: true,
+          tagPosition: 'bodyClose',
         },
       ],
     }
