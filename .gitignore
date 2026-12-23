@@ -1,10 +1,9 @@
 node_modules
 *.log*
-.nuxt
-.nitro
-.cache
-.output
 dist
+.wrangler
+.env
+.env.*
 .DS_Store
 .fleet
 .idea

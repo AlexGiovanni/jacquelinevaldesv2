@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Gistesy";
+  src: local("Gistesy"), url("../fonts/Gistesy.ttf") format("truetype");
+  font-display: swap;
+}
+
+@theme {
+  --font-Gistesy: "Gistesy", sans-serif;
+
+  --color-BUGreen-100: #9aaf9d;
+  --color-BUGreen-200: #9bb09d;
+  --color-BUGreen-300: #8ca590;
+  --color-BUGreen-400: #7e9982;
+  --color-BUGreen-500: #708e74;
+  --color-BUGreen-600: #658068;
+  --color-BUGreen-700: #5a715d;
+  --color-BUGreen-800: #4e6351;
+  --color-BUGreen-900: #435545;
+
+  --color-BUGold-100: #f2dab4;
+  --color-BUGold-200: #efd1a2;
+  --color-BUGold-300: #ecc78f;
+  --color-BUGold-400: #e9be7c;
+  --color-BUGold-500: #e6b56a;
+  --color-BUGold-600: #e3ac57;
+  --color-BUGold-700: #e0a345;
+  --color-BUGold-800: #e0a345;
+  --color-BUGold-900: #c9923e;
+
+  --color-JBlue-100: #f2dab4;
+  --color-JBlue-200: #efd1a2;
+  --color-JBlue-300: #ecc78f;
+  --color-JBlue-400: #e9be7c;
+  --color-JBlue-500: #00bcd4;
+  --color-JBlue-600: #e3ac57;
+  --color-JBlue-700: #e0a345;
+  --color-JBlue-800: #e0a345;
+  --color-JBlue-900: #c9923e;
+
+  --color-primary: #00bcd4;
+  --color-secondary: #e6b56a;
+}
