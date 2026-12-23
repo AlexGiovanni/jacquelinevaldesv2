@@ -16,6 +16,9 @@ export default defineNuxtConfig({
   modules: [
     '@nuxtjs/tailwindcss'
   ],
+  nitro: {
+    preset: 'cloudflare-module'
+  },
   runtimeConfig: {
     public: {
       contentfulSpace: process.env.CONTENTFUL_SPACE,
